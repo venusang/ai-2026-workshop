@@ -197,3 +197,5 @@ dist
 !.dev.vars.example
 .env*
 !.env.example
+**/wrangler.toml
+!**/wrangler.toml.example
